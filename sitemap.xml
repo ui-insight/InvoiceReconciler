@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/architecture/api-reference/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/architecture/overview/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/contributing/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/deployment/configuration/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/deployment/quickstart/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+    <url>
+         <loc>https://ui-insight.github.io/InvoiceReconciler/user-guide/getting-started/</loc>
+         <lastmod>2026-02-15</lastmod>
+    </url>
+</urlset>
