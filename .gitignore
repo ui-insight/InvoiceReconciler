@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+*.db
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Uploads
+uploads/
+
+# Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Data files (not part of the project)
+*.pdf
+*.docx
+*.xlsx
+*.xls
+*.zip
+*.csv
+!docs/**/*.pdf
+!docs/**/*.csv
+
+# MkDocs build output
+site/
+
+# Sample data directories
+data/
+samples/

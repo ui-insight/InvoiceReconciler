@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0984e3;
+  --color-primary-light: #74b9ff;
+  --color-primary-dark: #0770c2;
+  --color-success: #00b894;
+  --color-success-dark: #009d80;
+  --color-warning: #fdcb6e;
+  --color-danger: #e17055;
+  --color-danger-dark: #d63031;
+  --color-muted: #636e72;
+  --color-border: #dfe6e9;
+  --color-surface: #f5f6fa;
+  --color-surface-alt: #fafbfc;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+}
+
+/* Spinner animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 0.8s linear infinite;
+}

@@ -1,0 +1,79 @@
+site_name: InvoiceReconciler Documentation
+site_url: https://ui-insight.github.io/InvoiceReconciler
+site_description: >-
+  Open-source invoice reconciliation tool for matching invoices against
+  transaction reports. Built with React, FastAPI, and pandas.
+site_author: University of Idaho — Office of Research and Economic Development
+repo_url: https://github.com/ui-insight/InvoiceReconciler
+repo_name: ui-insight/InvoiceReconciler
+
+copyright: >-
+  Copyright &copy; 2024–2026 University of Idaho.
+  Licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL v3.0</a>.
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: custom
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - assets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.mark
+  - pymdownx.keys
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Architecture:
+      - System Overview: architecture/overview.md
+      - API Reference: architecture/api-reference.md
+  - Deployment:
+      - Quick Start: deployment/quickstart.md
+      - Configuration Reference: deployment/configuration.md
+  - User Guide:
+      - Getting Started: user-guide/getting-started.md
+  - Contributing:
+      - How to Contribute: contributing/index.md
